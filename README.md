@@ -6,6 +6,12 @@ As DreamTrip's CEO and CPO, I led the product, designed the UX and UI, and built
 
 *Founder-provided screenshot of the Russian-language product. The headline reads “We'll help you find the lowest hotel prices.”*
 
+## A bilingual product on the same routes
+
+Travelers can switch languages and keep the same page, dates and filters in the URL. The switcher sets `lang=en` or `lang=ru` and preserves the other query parameters. Try the hotel search in [English](https://dreamtrip.ru/?lang=en) or [Russian](https://dreamtrip.ru/?lang=ru).
+
+The English interface covers destinations, dates, guests, filters, results, errors, FAQs and contacts. Selected search requests fall back to Russian when the provider cannot return English data, so travelers may see some hotel or destination details in Russian.
+
 ## One screen, two starting points
 
 A traveler who already knows where to go can enter a destination, arrival and departure dates, and the number of guests in a single row. The search button sits at the end of that row. The form follows the order of decisions someone makes when planning a stay.
