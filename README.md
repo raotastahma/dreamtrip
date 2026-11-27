@@ -27,11 +27,17 @@ After travelers choose a check-in date, the calendar stays open. It highlights t
 
 For the desktop map view, I brought the compact mobile hotel cards into a narrow results column beside the map. This keeps the property's details and price visible while the traveler considers its location. Reusing the mobile layout reduced duplicate design and engineering work. Travelers can jump between properties in the list and on the map, highlight the corresponding result, and open the map centered on a property.
 
-<img src="assets/live-map-mobile-en.png" alt="Live mobile map of Dubai showing hotel prices without a property selected" width="390">
+![Desktop map of Dubai with Atlantis, The Palm selected in the results and highlighted on the map](assets/live-map-desktop-en.png)
+
+<img src="assets/live-map-mobile-en.png" alt="Mobile map of Dubai with Atlantis, The Palm selected and its photo visible in the property card" width="390">
 
 *On mobile, the map fills the screen. Selecting a price marker opens the corresponding property card.*
 
+## Compare offers for the same hotel
+
 I designed the offer cards to compare booking providers for the same property. The main offer stays prominent, with additional offers available in the card. Booking continues on the selected provider's website.
+
+![Four Seasons Hotel Moscow with a room photo and offers from Yandex Travel, Trip.com and Ostrovok](assets/live-four-seasons-offers-en.png)
 
 ## A search form that fits mobile
 
