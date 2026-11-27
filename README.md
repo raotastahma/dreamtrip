@@ -1,6 +1,11 @@
 # DreamTrip | a hotel metasearch product
 
-<img src="assets/dreamtrip-logo.svg" alt="DreamTrip" width="180">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dreamtrip-logo-on-white.svg">
+    <img src="assets/dreamtrip-logo.svg" alt="DreamTrip" width="232">
+  </picture>
+</p>
 
 DreamTrip helps travelers compare hotel prices across booking providers and choose where to book. Our team built DreamTrip by hand before the generative AI boom. I designed every UX and UI screen.
 
@@ -33,8 +38,6 @@ I designed the offer cards to compare booking providers for the same property. T
 On a narrow screen, the destination gets its own row, the two dates stay together, and the guest selector sits above the search action. The destination cards remain available below the form.
 
 <img src="assets/live-mobile-en.png" alt="Live English mobile homepage with stacked search fields and destination cards" width="390">
-
-*Screenshots captured directly from the live product on 27 November 2026 at native 2x desktop and 3x mobile resolution.*
 
 ## Try the product
 
