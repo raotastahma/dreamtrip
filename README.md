@@ -1,39 +1,43 @@
-# DreamTrip | Designing a hotel search product
+# DreamTrip | a hotel metasearch product
 
-As DreamTrip's CEO and CPO, I led the product, designed the UX and UI, and built every screen in Figma. I recruited the team, organized delivery and directed the frontend team's work. I negotiated with partners and external contractors. My co-founder led backend engineering.
+<img src="assets/dreamtrip-logo.svg" alt="DreamTrip" width="180">
 
-![DreamTrip hotel search screen with destination, travel dates and guest count above destination cards](assets/hotel-search.png)
+DreamTrip helps travelers compare hotel prices across booking providers and choose where to book. Our team built DreamTrip by hand before the generative AI boom. I designed every UX and UI screen.
 
-*Founder-provided screenshot of the Russian-language product. The headline reads “We'll help you find the lowest hotel prices.”*
+As CEO and CPO, I ran operations, recruited and managed the team, coordinated frontend delivery, and negotiated with partners and external contractors. I ran paid traffic tests and modeled the unit economics to assess what we could afford to spend acquiring a traveler. My co-founder led backend engineering.
 
-## A bilingual product on the same routes
+The site supports English and Russian.
 
-Travelers can switch languages and keep the same page, dates and filters in the URL. The switcher sets `lang=en` or `lang=ru` and preserves the other query parameters. Try the hotel search in [English](https://dreamtrip.ru/?lang=en) or [Russian](https://dreamtrip.ru/?lang=ru).
+![Live English homepage with destination, dates and guests above popular destination cards](assets/live-home-en.png)
 
-The English interface covers destinations, dates, guests, filters, results, errors, FAQs and contacts. Selected search requests fall back to Russian when the provider cannot return English data, so travelers may see some hotel or destination details in Russian.
+## Two ways to start a search
 
-## One screen, two starting points
+Travelers with a destination in mind can enter the place, dates and guest count in one form. Travelers still deciding can start with the destination cards below it. Both paths lead into the same hotel search experience.
 
-A traveler who already knows where to go can enter a destination, arrival and departure dates, and the number of guests in a single row. The search button sits at the end of that row. The form follows the order of decisions someone makes when planning a stay.
+After travelers choose a check-in date, the calendar stays open. It highlights the nights in their stay as they choose a check-out date.
 
-A traveler still choosing a destination has a second way in. Below the form, large cards show Moscow, Saint Petersburg and Kazan. Putting these entry points on one screen lets a traveler start with a place in mind or browse concrete suggestions.
+![Live date picker with 12 December selected for check-in and the range through 16 December highlighted for check-out](assets/live-dates-en.png)
 
-## From dates to a comparable offer
+## Compare location and price together
 
-**Choose the stay.** In my Figma handoff, selecting an arrival date keeps the calendar open and advances it to departure. The range stays highlighted as the traveler chooses the last day. The frontend team had an explicit rule for when to close the calendar: after the second date is selected.
+For the desktop map view, I brought the compact mobile hotel cards into a narrow results column beside the map. This keeps the property's details and price visible while the traveler considers its location. Reusing the mobile layout reduced duplicate design and engineering work. Travelers can jump between properties in the list and on the map, highlight the corresponding result, and open the map centered on a property.
 
-![Original Figma design showing an arrival date selected and the departure calendar open](assets/figma-dates.png)
+<img src="assets/live-map-mobile-en.png" alt="Live mobile map of Dubai showing hotel prices without a property selected" width="390">
 
-**Compare the same property across providers.** On desktop, I grouped the property photo, location and amenities on the left and prices for the same stay on the right. The card shows up to three additional offers up front. “All offers” keeps the rest available without making every hotel card taller.
+*On mobile, the map fills the screen. Selecting a price marker opens the corresponding property card.*
 
-![Original desktop Figma design for a hotel card with competing offers](assets/figma-offers.png)
+I designed the offer cards to compare booking providers for the same property. The main offer stays prominent, with additional offers available in the card. Booking continues on the selected provider's website.
 
-**Keep the decision visible on mobile.** The narrow card puts the stay length, room conditions, price and primary action together below the property details. Secondary offers sit behind a single control.
+## A search form that fits mobile
 
-<img src="assets/figma-mobile.png" alt="Original mobile Figma design with the price, booking provider and all-offers action" width="290">
+On a narrow screen, the destination gets its own row, the two dates stay together, and the guest selector sits above the search action. The destination cards remain available below the form.
 
-*These three images are exports from my original Figma handoff. Prices and dates are design examples.*
+<img src="assets/live-mobile-en.png" alt="Live English mobile homepage with stacked search fields and destination cards" width="390">
 
-## From design to delivery
+*Screenshots captured directly from the live product on 27 November 2026 at native 2x desktop and 3x mobile resolution.*
 
-I owned the product decisions and the Figma screens that communicated them. I assembled the team, coordinated frontend delivery, and handled conversations with partners and outside contractors. Backend engineering belonged to my co-founder. This case study shows the interface and the decisions I was responsible for.
+## Try the product
+
+Choose a destination, select check-in and check-out, set the guest count, and search. In the results, use filters to narrow the list or open **Map** to compare locations. Try it at [dreamtrip.ru](https://dreamtrip.ru/?lang=en).
+
+The project is currently on hold.
