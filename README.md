@@ -27,9 +27,13 @@ After travelers choose a check-in date, the calendar stays open. It highlights t
 
 Once travelers choose their dates, the results show booking offers for that stay. On desktop, I placed the photo, hotel details and offers side by side so travelers can scan the results quickly. They can sort by rating or price, apply filters, or open the map. On mobile, each card stacks the details and offers below the photo, with a shortcut to the hotel's location on the map.
 
+Travelers can use the arrows on desktop or swipe on mobile to browse hotel photos directly in the results. Clicking or tapping a photo opens the gallery for a full-size view, so they can compare rooms across hotels and keep their place in the search. Booking.com documents its full photo gallery on the individual property page. [Booking.com photo gallery documentation](https://developers.booking.com/connectivity/docs/photo-api/managing-photo-galleries)
+
+*The Four Seasons prices shown here are illustrative.*
+
 <p align="center">
-  <img src="assets/live-moscow-search-desktop-en.png" alt="Desktop search results for Moscow with booking offers for Four Seasons Hotel Moscow" width="71%">
-  <img src="assets/live-moscow-search-mobile-en.png" alt="Mobile search results for Moscow with a booking offer for Four Seasons Hotel Moscow" width="26%">
+  <img src="assets/moscow-search-desktop-example-en.png" alt="Desktop Moscow search results with illustrative Four Seasons prices of 68,000, 69,000 and 70,000 rubles" width="71%">
+  <img src="assets/moscow-search-mobile-example-en.png" alt="Mobile Moscow search results with all three illustrative Four Seasons offers expanded" width="26%">
 </p>
 
 ## Compare location and price together
@@ -47,9 +51,11 @@ For the desktop map view, I brought the compact mobile hotel cards into a narrow
 
 ## Compare offers for the same hotel
 
-I designed the offer cards to compare booking providers for the same property. The main offer stays prominent, with additional offers available in the card. Booking continues on the selected provider's website.
+I designed the offer cards to compare booking providers for the same property. The main offer stays prominent, and on mobile tapping **All offers** expands the comparison in the card. Booking continues on the selected provider's website.
 
-![Four Seasons Hotel Moscow with a room photo and offers from Yandex Travel, Trip.com and Ostrovok](assets/live-four-seasons-offers-en.png)
+*The sample rates are ₽68,000 on Yandex Travel, ₽69,000 on Trip.com and ₽70,000 on Ostrovok.*
+
+![Four Seasons Hotel Moscow with a room photo and three illustrative offers](assets/four-seasons-offers-example-en.png)
 
 ## Destination landing pages for SEO
 
@@ -59,12 +65,6 @@ I designed separate destination pages as entry points from organic search. Each 
   <img src="assets/live-dubai-list-desktop-en.png" alt="Desktop Dubai destination page showing an estimated nightly price for Atlantis, The Palm" width="71%">
   <img src="assets/live-dubai-list-mobile-en.png" alt="Mobile Dubai destination page showing an estimated nightly price for Atlantis, The Palm" width="26%">
 </p>
-
-## A search form that fits mobile
-
-On a narrow screen, the destination gets its own row, the two dates stay together, and the guest selector sits above the search action. The destination cards remain available below the form.
-
-<img src="assets/live-mobile-en.png" alt="Live English mobile homepage with stacked search fields and destination cards" width="390">
 
 ## Try the product
 
