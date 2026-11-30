@@ -23,13 +23,13 @@ After travelers choose a check-in date, the calendar stays open. It highlights t
 
 ![Live date picker with 12 December selected for check-in and the range through 16 December highlighted for check-out](assets/live-dates-en.png)
 
-## Browse hotel results
+## Browse live hotel results
 
-On desktop, I placed the photo, hotel details and price side by side so travelers can scan the results quickly. They can sort by rating or price, apply filters, or open the map from the controls above the list. On mobile, each card stacks the details and price below the photo, with a shortcut to its location on the map.
+Once travelers choose their dates, the results show booking offers for that stay. On desktop, I placed the photo, hotel details and offers side by side so travelers can scan the results quickly. They can sort by rating or price, apply filters, or open the map. On mobile, each card stacks the details and offers below the photo, with a shortcut to the hotel's location on the map.
 
 <p align="center">
-  <img src="assets/live-dubai-list-desktop-en.png" alt="Desktop hotel results for Dubai with the photo, details and estimated price for Atlantis, The Palm" width="71%">
-  <img src="assets/live-dubai-list-mobile-en.png" alt="Mobile hotel results for Dubai with the photo, details and estimated price for Atlantis, The Palm" width="26%">
+  <img src="assets/live-moscow-search-desktop-en.png" alt="Desktop search results for Moscow with booking offers for Four Seasons Hotel Moscow" width="71%">
+  <img src="assets/live-moscow-search-mobile-en.png" alt="Mobile search results for Moscow with a booking offer for Four Seasons Hotel Moscow" width="26%">
 </p>
 
 ## Compare location and price together
@@ -50,6 +50,15 @@ For the desktop map view, I brought the compact mobile hotel cards into a narrow
 I designed the offer cards to compare booking providers for the same property. The main offer stays prominent, with additional offers available in the card. Booking continues on the selected provider's website.
 
 ![Four Seasons Hotel Moscow with a room photo and offers from Yandex Travel, Trip.com and Ostrovok](assets/live-four-seasons-offers-en.png)
+
+## Destination landing pages for SEO
+
+I designed separate destination pages as entry points from organic search. Each city has its own URL, page title and description. Visitors can browse properties without entering travel dates. The cards show estimated nightly prices, and **Check prices** opens date selection so travelers can see booking offers for their stay.
+
+<p align="center">
+  <img src="assets/live-dubai-list-desktop-en.png" alt="Desktop Dubai destination page showing an estimated nightly price for Atlantis, The Palm" width="71%">
+  <img src="assets/live-dubai-list-mobile-en.png" alt="Mobile Dubai destination page showing an estimated nightly price for Atlantis, The Palm" width="26%">
+</p>
 
 ## A search form that fits mobile
 
