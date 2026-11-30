@@ -29,9 +29,12 @@ For the desktop map view, I brought the compact mobile hotel cards into a narrow
 
 ![Desktop map of Dubai with Atlantis, The Palm selected in the results and highlighted on the map](assets/live-map-desktop-en.png)
 
-<img src="assets/live-map-mobile-en.png" alt="Mobile map of Dubai with Atlantis, The Palm selected and its photo visible in the property card" width="390">
+<p align="center">
+  <img src="assets/live-map-mobile-en.png" alt="Dubai mobile map with Atlantis, The Palm selected" width="48%">
+  <img src="assets/live-dubai-list-mobile-en.png" alt="Dubai mobile hotel results after closing the map, with Atlantis, The Palm visible" width="48%">
+</p>
 
-*On mobile, the map fills the screen. Selecting a price marker opens the corresponding property card.*
+*On mobile, selecting a price marker opens the hotel card on the full-screen map. Closing the map takes travelers back to the same hotel in the results.*
 
 ## Compare offers for the same hotel
 
@@ -48,5 +51,3 @@ On a narrow screen, the destination gets its own row, the two dates stay togethe
 ## Try the product
 
 Choose a destination, select check-in and check-out, set the guest count, and search. In the results, use filters to narrow the list or open **Map** to compare locations. Try it at [dreamtrip.ru](https://dreamtrip.ru/?lang=en).
-
-The project is currently on hold.
