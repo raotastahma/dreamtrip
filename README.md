@@ -23,6 +23,15 @@ After travelers choose a check-in date, the calendar stays open. It highlights t
 
 ![Live date picker with 12 December selected for check-in and the range through 16 December highlighted for check-out](assets/live-dates-en.png)
 
+## Browse hotel results
+
+On desktop, I placed the photo, hotel details and price side by side so travelers can scan the results quickly. They can sort by rating or price, apply filters, or open the map from the controls above the list. On mobile, each card stacks the details and price below the photo, with a shortcut to its location on the map.
+
+<p align="center">
+  <img src="assets/live-dubai-list-desktop-en.png" alt="Desktop hotel results for Dubai with the photo, details and estimated price for Atlantis, The Palm" width="71%">
+  <img src="assets/live-dubai-list-mobile-en.png" alt="Mobile hotel results for Dubai with the photo, details and estimated price for Atlantis, The Palm" width="26%">
+</p>
+
 ## Compare location and price together
 
 For the desktop map view, I brought the compact mobile hotel cards into a narrow results column beside the map. This keeps the property's details and price visible while the traveler considers its location. Reusing the mobile layout reduced duplicate design and engineering work. Travelers can jump between properties in the list and on the map, highlight the corresponding result, and open the map centered on a property.
@@ -31,10 +40,10 @@ For the desktop map view, I brought the compact mobile hotel cards into a narrow
 
 <p align="center">
   <img src="assets/live-map-mobile-en.png" alt="Dubai mobile map with Atlantis, The Palm selected" width="48%">
-  <img src="assets/live-dubai-list-mobile-en.png" alt="Dubai mobile hotel results after closing the map, with Atlantis, The Palm visible" width="48%">
+  <img src="assets/live-map-mobile-unselected-en.png" alt="Mobile map of central Dubai showing hotel prices with no hotel selected" width="48%">
 </p>
 
-*On mobile, selecting a price marker opens the hotel card on the full-screen map. Closing the map takes travelers back to the same hotel in the results.*
+*On mobile, tap a price marker to open the hotel card. Tap an empty area to dismiss the card and continue exploring the map.*
 
 ## Compare offers for the same hotel
 
