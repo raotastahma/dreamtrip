@@ -15,6 +15,10 @@ The site supports English and Russian.
 
 ![Live English homepage with destination, dates and guests above popular destination cards](assets/live-home-en.png)
 
+## Business model
+
+DreamTrip earns an affiliate commission from an online travel agency (OTA) when a traveler follows an offer from DreamTrip and completes a booking on the partner’s site.
+
 ## Two ways to start a search
 
 Travelers with a destination in mind can enter the place, dates and guest count in one form. Travelers still deciding can start with the destination cards below it. Both paths lead into the same hotel search experience.
