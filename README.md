@@ -1,4 +1,4 @@
-# DreamTrip | a hotel metasearch product
+# DreamTrip
 
 <p align="center">
   <picture>
@@ -7,69 +7,71 @@
   </picture>
 </p>
 
-DreamTrip helps travelers compare hotel prices across booking providers and choose where to book. Our team built DreamTrip by hand before the generative AI boom. I designed every UX and UI screen.
+DreamTrip is a hotel metasearch product for travelers comparing prices across booking sites. The design challenge was to let someone switch between **which hotel**, **which neighborhood** and **which offer** without losing their place.
 
-As CEO and CPO, I ran operations, recruited and managed the team, coordinated frontend delivery, and negotiated with partners and external contractors. I ran paid traffic tests and modeled the unit economics to assess what we could afford to spend acquiring a traveler. My co-founder led backend engineering.
+**[Explore DreamTrip in English](https://dreamtrip.ru/?lang=en)** · [Search results](#comparing-hotels) · [Map design](#comparing-location-and-price) · [Business model](#acquisition-and-unit-economics)
 
-The site supports English and Russian.
+## My role
 
-![Live English homepage with destination, dates and guests above popular destination cards](assets/live-home-en.png)
+As co-founder, CEO and CPO, I designed the desktop and mobile experience, hired and managed the team, coordinated frontend delivery and negotiated with booking partners and contractors. My co-founder led backend engineering. We shipped the product in English and Russian.
 
-## Business model
+## Starting a search
 
-DreamTrip earns an affiliate commission from an online travel agency (OTA) when a traveler follows an offer from DreamTrip and completes a booking on the partner’s site.
+Travelers who know their destination can enter a city, dates and guests in one form. Those still exploring can start with a destination card. Both paths lead to the same results.
 
-## Two ways to start a search
+![English search page with the search form above destination cards](assets/live-home-en.png)
 
-Travelers with a destination in mind can enter the place, dates and guest count in one form. Travelers still deciding can start with the destination cards below it. Both paths lead into the same hotel search experience.
+I kept the calendar open after the first click. Highlighting the nights between check-in and check-out lets travelers check the length of their stay before searching.
 
-After travelers choose a check-in date, the calendar stays open. It highlights the nights in their stay as they choose a check-out date.
+![Calendar showing a stay from December 12 to December 16](assets/live-dates-en.png)
 
-![Live date picker with 12 December selected for check-in and the range through 16 December highlighted for check-out](assets/live-dates-en.png)
+## Comparing hotels
 
-## Browse live hotel results
+Opening a separate page for every hotel makes it hard to compare rooms. I put a gallery inside each result so travelers can browse photos with arrows on desktop or swipe on mobile. Selecting a photo opens the full-size view.
 
-Once travelers choose their dates, the results show booking offers for that stay. On desktop, I placed the photo, hotel details and offers side by side so travelers can scan the results quickly. They can sort by rating or price, apply filters, or open the map. On mobile, each card stacks the details and offers below the photo, with a shortcut to the hotel's location on the map.
-
-Travelers can use the arrows on desktop or swipe on mobile to browse hotel photos directly in the results. Clicking or tapping a photo opens the gallery for a full-size view, so they can compare rooms across hotels and keep their place in the search. Booking.com documents its full photo gallery on the individual property page. [Booking.com photo gallery documentation](https://developers.booking.com/connectivity/docs/photo-api/managing-photo-galleries)
-
-*The Four Seasons prices shown here are illustrative.*
+On desktop, photos, hotel details and offers sit side by side. On mobile, they stack in a single card with a shortcut to the map.
 
 <p align="center">
   <img src="assets/moscow-search-desktop-example-en.png" alt="Desktop Moscow search results with illustrative Four Seasons prices of 68,000, 69,000 and 70,000 rubles" width="71%">
   <img src="assets/moscow-search-mobile-example-en.png" alt="Mobile Moscow search results with all three illustrative Four Seasons offers expanded" width="26%">
 </p>
 
-## Compare location and price together
+*The Moscow examples use illustrative prices for the Four Seasons.*
 
-For the desktop map view, I brought the compact mobile hotel cards into a narrow results column beside the map. This keeps the property's details and price visible while the traveler considers its location. Reusing the mobile layout reduced duplicate design and engineering work. Travelers can jump between properties in the list and on the map, highlight the corresponding result, and open the map centered on a property.
+## Comparing location and price
 
-![Desktop map of Dubai with Atlantis, The Palm selected in the results and highlighted on the map](assets/live-map-desktop-en.png)
+The desktop map needed room for both the map and a useful list of hotels. I reused the mobile card in the left column. Selecting a hotel connects its details to the matching price marker and keeps the surrounding options in view.
+
+![Desktop map of Dubai with Atlantis, The Palm selected in both the results and the map](assets/live-map-desktop-en.png)
+
+On mobile, tapping a price opens the hotel card. Tapping the map again dismisses it, giving the space back to the map.
 
 <p align="center">
   <img src="assets/live-map-mobile-en.png" alt="Dubai mobile map with Atlantis, The Palm selected" width="48%">
   <img src="assets/live-map-mobile-unselected-en.png" alt="Mobile map of central Dubai showing hotel prices with no hotel selected" width="48%">
 </p>
 
-*On mobile, tap a price marker to open the hotel card. Tap an empty area to dismiss the card and continue exploring the map.*
+## Choosing a booking provider
 
-## Compare offers for the same hotel
+After choosing a hotel, travelers still have to decide where to book. The card keeps the leading offer visible and lets them expand **All offers** to compare rates for the same property. Selecting an offer takes them to the provider to complete the booking.
 
-I designed the offer cards to compare booking providers for the same property. The main offer stays prominent, and on mobile tapping **All offers** expands the comparison in the card. Booking continues on the selected provider's website.
+![Illustrative rates for Four Seasons Hotel Moscow from Yandex Travel, Trip.com and Ostrovok](assets/four-seasons-offers-example-en.png)
 
-*The sample rates are ₽68,000 on Yandex Travel, ₽69,000 on Trip.com and ₽70,000 on Ostrovok.*
+## Bringing visitors in through search
 
-![Four Seasons Hotel Moscow with a room photo and three illustrative offers](assets/four-seasons-offers-example-en.png)
-
-## Destination landing pages for SEO
-
-I designed separate destination pages as entry points from organic search. Each city has its own URL, page title and description. Visitors can browse properties without entering travel dates. The cards show estimated nightly prices, and **Check prices** opens date selection so travelers can see booking offers for their stay.
+A visitor landing on a city page from a search engine may have no dates yet. I designed a page for each destination with its own URL, title and description. Visitors can browse estimated nightly rates before choosing dates. **Check prices** opens the calendar and starts a search for that stay.
 
 <p align="center">
   <img src="assets/live-dubai-list-desktop-en.png" alt="Desktop Dubai destination page showing an estimated nightly price for Atlantis, The Palm" width="71%">
   <img src="assets/live-dubai-list-mobile-en.png" alt="Mobile Dubai destination page showing an estimated nightly price for Atlantis, The Palm" width="26%">
 </p>
 
-## Try the product
+## Acquisition and unit economics
 
-Choose a destination, select check-in and check-out, set the guest count, and search. In the results, use filters to narrow the list or open **Map** to compare locations. Try it at [dreamtrip.ru](https://dreamtrip.ru/?lang=en).
+The model was affiliate commission on completed bookings. I ran paid traffic tests and modeled how much we could afford to spend per visitor.
+
+The key question was what happened after a traveler left DreamTrip. A click on a partner offer only generated revenue if the traveler went on to complete a qualifying booking. I used that distinction to evaluate acquisition costs.
+
+**Expected commission per visit** = share of visits with a partner click × booking conversion after the click × average commission per qualifying booking.
+
+This gave us a ceiling for the cost of a paid visit before operating expenses. It also explained why a change that increased outbound clicks could still leave the economics unchanged if those visitors booked less often.
